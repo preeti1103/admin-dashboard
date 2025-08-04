@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #252525;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-top: 2px;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: bold;
+}
+
+/* Dark Mode */
+.dark-mode {
+  background-color: #1a1a1a;
+  color: #d0d0d0;
+}
+
+.dark-mode .sidebar {
+  background-color: #222;
+}
+
+.dark-mode .navbar {
+  background-color: #2a2a2a;
+}
+
+.dark-mode input,
+.dark-mode select {
+  background-color: #333;
+  color: #fff;
+  border-color: #555;
+}

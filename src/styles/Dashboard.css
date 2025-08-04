@@ -1,0 +1,19 @@
+.dashboard {
+    display: flex;
+}
+
+.dashboard-content {
+    flex: 1;
+    padding: 20px;
+    background-color: #f8f9fa;
+}
+
+.chart-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+.dark-mode .dashboard-content {
+    background-color: #1a1a1a;
+}
